@@ -1,82 +1,335 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>I also like you ❤️</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
-<style>
-body{
-  background: linear-gradient(180deg,#ff6b81,#ffd166);
-  font-family: 'Poppins', sans-serif;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  height: 100vh;
-  overflow: hidden;
-  text-align: center;
-}
-h1{
-  font-size: 56px;
-  animation: pop 1s ease forwards;
-}
-@keyframes pop {
-  0%{transform: scale(0);}
-  80%{transform: scale(1.1);}
-  100%{transform: scale(1);}
-}
-.heart{
-  position: absolute;
-  font-size: 24px;
-  animation: float 5s linear infinite;
-}
-@keyframes float {
-  from{transform: translateY(0); opacity:1;}
-  to{transform: translateY(-800px); opacity:0;}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Letter for Shrishti ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 35px 15px;
+      font-family: 'Playfair Display', serif;
+      background: linear-gradient(135deg, #ffd6e2, #fff0f4, #ffc4d5);
+      color: #593344;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+      animation: appear 1.2s ease;
+    }
+
+    .top-heart {
+      font-size: 55px;
+      animation: heartbeat 1.2s infinite;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      color: #d6336c;
+      font-size: clamp(38px, 8vw, 55px);
+      margin: 10px 0;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #986078;
+      margin-bottom: 30px;
+    }
+
+    .letter {
+      background: #fffaf5;
+      padding: clamp(25px, 6vw, 55px);
+      border-radius: 8px;
+      text-align: left;
+      box-shadow: 0 12px 35px rgba(130, 50, 80, 0.15);
+      border: 1px solid #f4d9dc;
+      position: relative;
+      line-height: 1.9;
+      font-size: 15.5px;
+    }
+
+    .letter::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px solid #f3d8dd;
+      pointer-events: none;
+      border-radius: 5px;
+    }
+
+    .letter-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .dear {
+      font-family: 'Dancing Script', cursive;
+      font-size: 31px;
+      color: #d6336c;
+      margin-bottom: 20px;
+    }
+
+    .letter p {
+      margin: 0 0 17px;
+    }
+
+    .highlight {
+      color: #d6336c;
+      font-weight: bold;
+    }
+
+    .love-line {
+      font-family: 'Dancing Script', cursive;
+      font-size: 30px;
+      color: #d6336c;
+      text-align: center;
+      margin: 25px 0;
+      line-height: 1.4;
+    }
+
+    .questions {
+      text-align: center;
+      margin-top: 35px;
+      padding: 25px 12px;
+      background: #fff0f4;
+      border-radius: 12px;
+      border: 1px dashed #e8a0b8;
+    }
+
+    .questions p {
+      font-family: 'Dancing Script', cursive;
+      font-size: clamp(24px, 5vw, 31px);
+      color: #c52f66;
+      margin: 12px 0;
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 35px;
+      font-family: 'Dancing Script', cursive;
+      font-size: 27px;
+      color: #d6336c;
+    }
+
+    .footer {
+      margin-top: 30px;
+      color: #a35d78;
+      font-size: 14px;
+    }
+
+    @keyframes heartbeat {
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .floating {
+      position: fixed;
+      bottom: -30px;
+      pointer-events: none;
+      z-index: 5;
+      animation: float 8s linear forwards;
+    }
+
+    @keyframes float {
+      to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 25px 12px;
+      }
+
+      .letter {
+        font-size: 14.5px;
+        line-height: 1.85;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>I Love  You 2 ❤️</h1>
-  <h4>Mai koi shayar to nahi but kuch likha hai tumhare liye <h4>
-    <p>💕</p>
-  <p>Pata nahi kab shuru hua,
-par tumse baat karte hue hamesha ek alag sa sukoon milta hai.
-Tumhari baatein simple hoti hain,
-par unmein ek ajeeb sa charm hota hai, jo dil ko khinch leta hai.
 
-Kabhi sochta hoon, ye sab sirf ek coincidence hai,
-par har baar tumse baat karke lagta hai, nahi — kuch toh khaas baat hai.
+  <div class="container">
 
-Main yeh nahi keh raha ki mujhe pyaar ho gaya hai,
-bas itna keh raha hoon — tum pasand ho… wo bhi dil se, bina kisi reason ke.
+    <div class="top-heart">❤️</div>
 
-Tumhari muskaan, tumhara andaaz, aur wo chhoti chhoti baatein —
-sab milke ek aisi feeling dete hain, jo shayad shabdon me likh nahi sakta.
+    <h1>A Letter From My Heart</h1>
+    <div class="subtitle">Something I've wanted to tell you for a while...</div>
 
-Bas itna samajh lo…
-tum pasand ho, aur yeh pasand kisi logic se nahi — bas dil se hai. 💕</p>
-    <footer>
-  <p>© 2025 Made with 💕 by Sidharth Sharma</p>
-</footer>
+    <div class="letter">
+      <div class="letter-content">
 
-  
+        <div class="dear">Dear Shrishti,</div>
 
-<script>
-function createHeart(){
-  const heart = document.createElement('div');
-  heart.classList.add('heart');
-  heart.innerText = ['❤️','💖','💕','💘','💞'][Math.floor(Math.random()*5)];
-  heart.style.left = Math.random() * 100 + 'vw';
-  heart.style.animationDuration = (3 + Math.random()*3) + 's';
-  document.body.appendChild(heart);
-  setTimeout(()=>heart.remove(),5000);
-}
-setInterval(createHeart,200);
-</script>
+        <p>
+          I never imagined I'd be doing something like this.
+        </p>
+
+        <p>
+          You were my first friend at LPU. Little did I know that
+          the person I met back then would become someone so important
+          in my life. I never thought we'd stay friends for this long,
+          let alone reach a point where I'd be writing you a letter like this.
+        </p>
+
+        <p>
+          Remember how I used to call you my sister? I knew it used
+          to frustrate you, and honestly, I sometimes did it just to
+          annoy you. But that was never really what I felt or what I intended.
+        </p>
+
+        <p>
+          As time passed, something changed. Somewhere between all our
+          conversations, little moments, arguments and memories,
+          I started developing feelings for you. But I wasn't ready
+          to accept them, perhaps because I was scared of what they
+          meant or what they could change between us.
+        </p>
+
+        <p>
+          And then came that long gap.
+        </p>
+
+        <p>
+          Sometimes, distance makes you realise the importance of
+          someone in ways that being around them never could.
+          It made me understand how much you meant to me and how
+          much I'd been taking your presence for granted.
+        </p>
+
+        <p>
+          I also know that my negligence hurt you. I know there were
+          times when you deserved more care, attention and effort
+          from me, and I wasn't there the way I should have been.
+          <span class="highlight">
+            I will always be sorry for that.
+          </span>
+          I can't change what happened, but I genuinely want to be
+          better from here onwards.
+        </p>
+
+        <p class="highlight" style="text-align:center; font-size:17px;">
+          But yaar... jisse pyaar karti hai, uske liye ek chance
+          toh banta hai na? 🥹
+        </p>
+
+        <p>
+          Finally, I've realised something that I can no longer
+          hide from myself.
+        </p>
+
+        <div class="love-line">
+          I LOVE YOU. ❤️
+        </div>
+
+        <p>
+          More than you could probably imagine right now.
+        </p>
+
+        <p>
+          You know, I'm an extreme player. But now, mai tere se
+          extreme pyaar karta hoon! 😂❤️ Obsessed hoon tere se!
+          And for once, I don't want to play it cool or pretend
+          that I don't care. I want you to know exactly how much
+          you mean to me.
+        </p>
+
+        <p>
+          I don't know what the next 365 days have written for us.
+          I don't know what life has planned, or where this journey
+          might take us. But if I could choose one person to make
+          memories with, share my happiness and sadness with, talk
+          endlessly with or sit in comfortable silence with, and
+          find my peace in...
+        </p>
+
+        <div class="love-line">
+          I'd still choose YOU. Every single time. ❤️
+        </div>
+
+        <p>
+          I don't promise that every day will be perfect. But I
+          promise that I'll try, that I'll communicate, that I'll
+          make an effort, and that I won't take what we have for granted.
+        </p>
+
+        <p>
+          I don't want to just be another chapter in your story.
+          I'd love to be someone who makes the chapters ahead
+          a little more beautiful.
+        </p>
+
+        <p>
+          So, Shrishti, I have just a few questions for you...
+        </p>
+
+        <div class="questions">
+          <p>Will you be the same with me?</p>
+          <p>Can I keep you beside me, through all the little and big moments of life?</p>
+          <p class="highlight">Will you be mine? ❤️</p>
+        </div>
+
+        <div class="signature">
+          With all my love,<br>
+          Chinmay ❤️
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer">
+      Made with all my heart, just for you. 💗
+    </div>
+
+  </div>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'floating';
+
+      const hearts = ['❤️', '💕', '💗', '💖', '💘'];
+      heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (15 + Math.random() * 18) + 'px';
+      heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 10000);
+    }
+
+    setInterval(createHeart, 650);
+  </script>
+
 </body>
 </html>
-
-
