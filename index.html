@@ -1,102 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Do you like me?</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-body{
-  background: radial-gradient(circle at top left, #ff6b81 0%, #0f1724 60%);
-  font-family: 'Poppins', sans-serif;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  height: 100vh;
-  text-align: center;
-  overflow: hidden;
-}
-h1{font-size: 48px; margin-bottom: 20px;}
-button{
-  padding: 15px 35px;
-  margin: 10px;
-  border: none;
-  border-radius: 10px;
-  font-size: 20px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-.yes{background-color: #ff6b81; color: white;}
-.no{background-color: rgba(255,255,255,0.1); color: white;}
-.no:hover{background-color: rgba(255,255,255,0.3);}
-</style>
-</head>
-<body>
-  <h1>Do you Love me? 💫</h1>
-  <div>
-   
 
-    <button class="yes" onclick="window.location.href='yes.html'">YES</button>
-    <button class="no" onclick="window.location.href='think-again.html'">NO</button>
-  </div>
-   <footer >
-  <p>© 2025 Made with 💕 by Sidharth Sharma</p>
-</footer>
-<script data-rakshak-site="5c32d514-1edf-47b2-a90d-657257c4c473">
-  (function () {
-    try {
-      var endpoint = "https://www.rakshakfirewall.com/api/ingest";
-      var siteId = "5c32d514-1edf-47b2-a90d-657257c4c473";
-      var browserKey = "67a09e26619f4debbeeb72a8278520222b689c7b5e0a476899c48a372179d0b7";
-      var marker = "__rkTracking_" + siteId;
-      if (window[marker]) return;
-      window[marker] = true;
-      var lastPath = "";
-      function sendVisit() {
-        try {
-          var current = location.pathname + location.search + location.hash;
-          if (!current || current === lastPath) return;
-          lastPath = current;
-          fetch(endpoint, {
-            method: "POST",
-            keepalive: true,
-            headers: {
-              "Content-Type": "application/json",
-              "x-site-key": browserKey
-            },
-            body: JSON.stringify({
-              site_id: siteId,
-              key: browserKey,
-              url: current.slice(0, 2000),
-              referrer: document.referrer
-            })
-          }).catch(function () {});
-        } catch (e) {}
-      }
-      sendVisit();
-      window.addEventListener("rakshak:navigate", sendVisit);
-      if (!window.__rakshakNavPatched) {
-        window.__rakshakNavPatched = true;
-        ["pushState", "replaceState"].forEach(function (fn) {
-          var orig = history[fn];
-          if (typeof orig === "function") {
-            history[fn] = function () {
-              var out = orig.apply(this, arguments);
-              setTimeout(function () { window.dispatchEvent(new Event("rakshak:navigate")); }, 0);
-              return out;
-            };
-          }
-        });
-        window.addEventListener("popstate", function () { window.dispatchEvent(new Event("rakshak:navigate")); });
-        window.addEventListener("hashchange", function () { window.dispatchEvent(new Event("rakshak:navigate")); });
-      }
-    } catch (e) {}
-  })();
-</script>
-</body>
-</html>
+<p>
+  Hey Shrishti! So, I've been planning
+  something special for you...
+</p>
 
+<p>
+  And guess what? I finally decided
+  it's time to reveal it! 🤭
+</p>
 
+<div class="question">
+  I have a surprise for you! 🎁
+  <br>
+  Do you want it? 🥹
+</div>
 
+<div class="buttons">
+  <button class="yes" onclick="location.href='yes.html'">
+    YESSS! 😍
+  </button>
+
+  <button class="no" onclick="location.href='think-again.html'">
+    NO 🙈
+  </button>
+</div>
