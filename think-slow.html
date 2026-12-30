@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Think Again, Shrishti! ❤️</title>
+  <title>Think Again, Shrishti ❤️</title>
 
   <style>
     * { box-sizing: border-box; }
@@ -23,24 +23,17 @@
     }
 
     .card {
-      background: rgba(255,255,255,0.92);
+      background: white;
       padding: 40px 25px;
       border-radius: 25px;
       max-width: 440px;
       width: 100%;
       box-shadow: 0 12px 35px #d88ba555;
-      animation: appear 1s ease;
     }
 
-    .emoji {
-      font-size: 75px;
-      animation: heartbeat 1.3s infinite;
-    }
+    .emoji { font-size: 70px; }
 
-    h1 {
-      color: #d6336c;
-      font-size: 27px;
-    }
+    h1 { color: #d6336c; }
 
     p {
       font-size: 17px;
@@ -48,47 +41,34 @@
     }
 
     button {
-      background: #e75480;
-      color: white;
       border: none;
-      padding: 14px 30px;
+      padding: 14px 28px;
       border-radius: 30px;
       font-size: 16px;
       cursor: pointer;
-      margin-top: 15px;
-      transition: 0.3s;
+      margin: 10px 5px;
+      background: #e75480;
+      color: white;
     }
 
-    button:hover {
-      background: #c92f65;
-      transform: scale(1.05);
+    button:hover { background: #c92f65; }
+
+    .no {
+      background: #f5dce5;
+      color: #853653;
     }
 
-    .footer {
+    #extra {
+      display: none;
       margin-top: 25px;
-      font-size: 13px;
-      color: #b16b85;
-    }
-
-    @keyframes heartbeat {
-      50% { transform: scale(1.15); }
-    }
-
-    @keyframes appear {
-      from {
-        opacity: 0;
-        transform: translateY(20px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      padding: 18px;
+      background: #fff0f4;
+      border-radius: 15px;
     }
   </style>
 </head>
 
 <body>
-
   <div class="card">
 
     <div class="emoji">🥹💕</div>
@@ -106,20 +86,33 @@
       and the feelings behind it a chance. ❤️
     </p>
 
-    <p>
-      Waise bhi, itna effort kiya hai...
-      Ek baar YES toh banta hai na? 🙈
-    </p>
+    <p>Ek baar dil se soch lo? 🥹</p>
 
     <button onclick="location.href='yes.html'">
-      Okay, YES! ❤️
+      YES! ❤️
     </button>
 
-    <div class="footer">
-      Made with love, by Your Home.. ❤️
+    <button class="no" onclick="showMessage()">
+      Still NO 🙈
+    </button>
+
+    <div id="extra">
+      <p>
+        Achha baba! But before you decide,
+        will you at least read what I've written for you? 🥺
+      </p>
+
+      <button onclick="location.href='yes.html'">
+        Read my letter ❤️
+      </button>
     </div>
 
   </div>
 
+  <script>
+    function showMessage() {
+      document.getElementById('extra').style.display = 'block';
+    }
+  </script>
 </body>
 </html>
